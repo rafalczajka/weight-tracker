@@ -21,7 +21,7 @@
     "@weight-tracker/api-client": "workspace:*",
     "@weight-tracker/client-config": "workspace:*",
     "@weight-tracker/client-core": "workspace:*",
-    "lucide-react-native": "1.81.0",
+    "lucide-react-native": "1.87.0",
     "react": "19.3.1",
     "react-native": "0.88.1",
     "react-native-app-auth": "8.5.1",
@@ -30,13 +30,13 @@
     "react-native-permissions": "5.7.0",
     "react-native-safe-area-context": "5.11.1",
     "react-native-screens": "4.30.1",
-    "react-native-svg": "15.16.1"
+    "react-native-svg": "15.16.2"
   },
   "devDependencies": {
-    "@babel/core": "7.29.13",
-    "@babel/plugin-transform-export-namespace-from": "7.29.15",
-    "@babel/preset-env": "7.29.14",
-    "@babel/runtime": "7.29.15",
+    "@babel/core": "7.29.17",
+    "@babel/plugin-transform-export-namespace-from": "7.29.17",
+    "@babel/preset-env": "7.29.17",
+    "@babel/runtime": "7.29.17",
     "@react-native-community/cli": "20.2.0",
     "@react-native-community/cli-platform-android": "20.2.0",
     "@react-native-community/cli-platform-ios": "20.2.0",
